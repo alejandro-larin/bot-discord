@@ -6,10 +6,14 @@
   "scripts": {
     "typecheck": "bun check",
     "start": "bun src/index.ts",
-    "deploy": "bun  src/deploy-commands.ts "
+    "deploy": "bun  src/deploy-commands.ts ",
+    "prepare": "husky"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3"
   },
   "peerDependencies": {
     "typescript": "^7"
@@ -18,5 +22,8 @@
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
     "zod": "^4.6.7"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,json,css,md}": "prettier --write"
   }
 }
