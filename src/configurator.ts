@@ -1,6 +1,6 @@
-import { GatewayIntentBits } from "discord.js";
-import { Bot, type Command } from "./bot";
-import { attachEvents } from "./events";
+import { GatewayIntentBits } from 'discord.js';
+import { Bot, type Command } from './bot';
+import { attachEvents } from './events';
 
 export class BotConfigurator {
   static create(commandList: Command[]): Bot {
@@ -13,6 +13,7 @@ export class BotConfigurator {
     }
 
     attachEvents(bot);
+
     return bot;
   }
 }
